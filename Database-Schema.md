@@ -1,4 +1,4 @@
-## `User`
+## `Users`
 
 | column name      | data type | details                   |
 | :--------------- | :-------: | :------------------------ |
@@ -27,9 +27,9 @@
 | `updatedAt`    | datetime  | not null              |
 
 - Sequelize `belongsTo` `Users`
-- Sequelize `belongsTo` `Bet`
+- Sequelize `belongsTo` `Bets`
 
-## `Bet`
+## `Bets`
 
 | column name    | data type | details               |
 | :------------- | :-------: | :-------------------- |
