@@ -20,7 +20,6 @@
 | column name    | data type | details               |
 | :------------- | :-------: | :-------------------- |
 | `id`           |  integer  | not null, primary key |
-| `teams`        |  string   | not null              |
 | `betId`        | integer   | not null              |           
 | `userId`       | integer   | not null              |
 | `createdAt`    | datetime  | not null              |
