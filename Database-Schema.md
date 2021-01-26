@@ -30,15 +30,20 @@
 
 ## `Bets`
 
-| column name    | data type | details               |
-| :------------- | :-------: | :-------------------- |
-| `id`           |  integer  | not null, primary key |
-| `teams`        |  string   | not null              |
-| `line`         |  string   | not null              |
-| `Details`      |   text    | not null              |
-| `userId`       |   integer | not null              |
-| `createdAt`    | datetime  | not null              |
-| `updatedAt`    | datetime  | not null              |
+| column name           | data type | details               |
+| :-------------        | :-------: | :-------------------- |
+| `id`                  |  integer  | not null, primary key |
+| `teams`               |  string   | not null              |
+| `HomeTeamMoneyline`.  |  string   | not null              |
+| `AwayTeamMoneyline`.  |  string   | not null              |
+| `HomeTeamSpread`      |  string   | not null              |
+| `AwayTeamSpread`      |  string   | not null              |
+| `OverTotal`           |  string   | not null              |
+| `UnderTotal`          |  string   | not null              |
+| `Details`             |   text    | not null              |
+| `userId`              |   integer | not null              |
+| `createdAt`           | datetime  | not null              |
+| `updatedAt`           | datetime  | not null              |
 
 - Sequelize `belongsTo` `Users` 
 - Sequelize `hasMany` `Portfolio` association
