@@ -11,7 +11,7 @@
 
 - unique index on `username`
 - unique index on `email`
-- Sequelize `hasMany` `Portfolio` association
+- Sequelize `hasOne` `Profile` association
 - Sequelize `hasMany` `Bets` association
 
 
@@ -25,24 +25,20 @@
 | `updatedAt`    | datetime  | not null              |
 
 - Sequelize `belongsTo` `Users`
-- Sequelize `hasMany` `Bets`
+- Sequelize `belongs to many` `Bets`
 
 ## `Bets`
 
 | column name           | data type | details               |
 | :-------------        | :-------: | :-------------------- |
 | `id`                  |  integer  | not null, primary key |
-| `teams`               |  string   | not null              |
-| `homeTeamMoneyline`.  |  string   | not null              |
-| `awayTeamMoneyline`.  |  string   | not null              |
-| `homeTeamSpread`      |  string   | not null              |
-| `awayTeamSpread`      |  string   | not null              |
-| `OverTotal`           |  string   | not null              |
-| `UnderTotal`          |  string   | not null              |
-| `Details`             |   text    | not null              |
-| `profileId`           |   integer | not null              |
+| `player`              |  string   | not null              |
+| `over`                |  string   | not null              |
+| `under`               |  string   | not null              |
+| `details`             |   text    | not null              |
 | `createdAt`           | datetime  | not null              |
 | `updatedAt`           | datetime  | not null              |
 
-- Sequelize `belongsTo` `Users` 
-- Sequelize `belongsTo` `Profile` association
+- Sequelize `Bet.belongsToMany(models.Profile, columnMapping)  through: 'Profile_Bet',
+      foreignKey: 'betId',
+      otherKey: 'profileId'`
